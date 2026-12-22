@@ -16,9 +16,9 @@
 | --- | --- |
 | **[Bountypedia](https://bountypedia.com)** | The reference site for One Piece card collectors. **13,822 cards** from 1999 to today, **56,820 card pages** in English, French, Spanish and Italian. Astro on Cloudflare Pages, card pages built at the edge from D1, images on R2, a price index computed every day on a server. |
 | **The Bounty skills** | Ask any AI `bounty OP05-119`: it finds the exact card, its real price and the cheapest listing. Nine Agent Skills, one command that prints the whole reply, **971 offline tests** on Windows, macOS and Linux, Python standard library only. Runs in Claude Code, Codex, Gemini, Copilot and Cursor. |
-| **[YouTube Domination Factory](https://github.com/NassBarbossa/youtube-domination-factory)** | Agent teams that run a YouTube channel, from research to script, titles, thumbnails, description and repurposing. **279 commits.** |
+| **YouTube Domination Factory** · private | Agent teams that run a YouTube channel, from research to script, titles, thumbnails, description and repurposing. **279 commits.** |
 | **[Quorum](https://github.com/NassBarbossa/quorum)** | The coordination layer for on-chain shareholders: signed, weighted, verifiable voting instructions for tokenized equities on Solana. |
-| **[Content Machine](https://github.com/NassBarbossa/content-machine)** | Content repurposing that improves itself: two engines, A/B tests, a feedback loop that keeps the winner. |
+| **Content Machine** · private | Content repurposing that improves itself: two engines, A/B tests, a feedback loop that keeps the winner. |
 | **Bounty** · private, crew of four | An agent that spots undervalued phygital cards across NFT marketplaces. I build its pricing module: reference price sources, each card matched to its exact variant, guards against polluted prices. |
 
 ## 💰 Bounty board
