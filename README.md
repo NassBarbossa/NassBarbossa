@@ -4,18 +4,33 @@
 
 <p align="center">
   <a href="https://bountypedia.com"><img alt="bountypedia.com: 13,822 cards" src="https://img.shields.io/badge/bountypedia.com-13%2C822%20cards-43E6B5?style=for-the-badge&labelColor=161B22"></a>
-  <img alt="Agent Skills for Claude, Codex and Gemini" src="https://img.shields.io/badge/agent%20skills-Claude%20%C2%B7%20Codex%20%C2%B7%20Gemini-43E6B5?style=for-the-badge&labelColor=161B22">
+  <a href="https://github.com/Bountypedia/bounty-skill"><img alt="The Bounty skills: available now" src="https://img.shields.io/badge/bounty%20skills-available%20now-43E6B5?style=for-the-badge&labelColor=161B22"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=NassBarbossa&color=43E6B5&style=for-the-badge&label=VISITORS&labelColor=161B22">
 </p>
 
 **Ahoy, I'm Nass.** I build AI agents that hunt prices, and the data they run on. My crew ships in TypeScript and Python, on Cloudflare's edge, with Claude Code as first mate.
+
+## ⚓ Out now: the Bounty skills
+
+<a href="https://github.com/Bountypedia/bounty-skill">
+  <img src="https://raw.githubusercontent.com/Bountypedia/bounty-skill/main/assets/banner.png" alt="The real price of your One Piece cards. A terminal answers bounty OP05-119 with the exact card, its prices and the cheapest listing." width="100%">
+</a>
+
+Ask the AI you already use `bounty OP05-119`: it finds the exact card, what it really sells for and the cheapest listing. Nine skills, free and open source. In Claude Code:
+
+```
+/plugin marketplace add bountypedia/bounty-skill
+/plugin install bounty-skill@bountypedia
+```
+
+**[Get the Bounty skills](https://github.com/Bountypedia/bounty-skill)** · [Install in Codex, Copilot, Cursor, Gemini CLI and more](https://github.com/Bountypedia/bounty-skill#install)
 
 ## 🏴‍☠️ Ships I'm sailing
 
 | Ship | What it does |
 | --- | --- |
 | **[Bountypedia](https://bountypedia.com)** | The reference site for One Piece card collectors. **13,822 cards** from 1999 to today, **56,820 card pages** in English, French, Spanish and Italian. Astro on Cloudflare Pages, card pages built at the edge from D1, images on R2, a price index computed every day on a server. |
-| **The Bounty skills** | Ask any AI `bounty OP05-119`: it finds the exact card, its real price and the cheapest listing. Nine Agent Skills, one command that prints the whole reply, **971 offline tests** on Windows, macOS and Linux, Python standard library only. Runs in Claude Code, Codex, Gemini, Copilot and Cursor. |
+| **[The Bounty skills](https://github.com/Bountypedia/bounty-skill)** · out now | Nine Agent Skills that tell you what a One Piece card is worth before you pay for it. One command prints the whole reply, **971 offline tests** on Windows, macOS and Linux, Python standard library only. Runs in Claude Code, Codex, Gemini, Copilot and Cursor. |
 | **YouTube Domination Factory** · private | Agent teams that run a YouTube channel, from research to script, titles, thumbnails, description and repurposing. **279 commits.** |
 | **[Quorum](https://github.com/NassBarbossa/quorum)** | The coordination layer for on-chain shareholders: signed, weighted, verifiable voting instructions for tokenized equities on Solana. |
 | **Content Machine** · private | Content repurposing that improves itself: two engines, A/B tests, a feedback loop that keeps the winner. |
